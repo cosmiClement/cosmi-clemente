@@ -13,19 +13,18 @@ He desarrollado sistemas como gestión de hato lechero, inventarios y plataforma
 ---
 
 ## 🛠️ Tecnologías
+## 🛠️ Tecnologías
 
-### Lenguajes
-Java | Python | JavaScript  
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-ES6+-yellow?style=for-the-badge&logo=javascript)
 
-### Frontend
-React | React Native | HTML | CSS  
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql)
 
-### Backend
-Node.js | Express | APIs REST | Prisma 
-
-### Base de datos
-PostgreSQL | MySQL | Supabase  
-
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git)
+![Figma](https://img.shields.io/badge/Figma-000000?style=for-the-badge&logo=figma)
 ---
 
 ## 📌 Proyectos destacados
@@ -37,12 +36,4 @@ PostgreSQL | MySQL | Supabase
 
 ## 📫 Contacto
 cosmiclementeflores@gmail.com
-## 🛠️ Tecnologías
 
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql)
-
-## 📊 Estadísticas
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=TU_USUARIO&show_icons=true&theme=radical)
