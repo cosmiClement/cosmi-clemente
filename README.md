@@ -1,5 +1,5 @@
-# cosmi-clemente
-# 👨‍💻 Hola, soy Cosmi
+
+# 👨‍💻 Hola, soy Cosmi Clemente
 
 💻 Desarrollador Web & Móvil  
 📍 Cochabamba, Bolivia  
@@ -37,3 +37,12 @@ PostgreSQL | MySQL | Supabase
 
 ## 📫 Contacto
 cosmiclementeflores@gmail.com
+## 🛠️ Tecnologías
+
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql)
+
+## 📊 Estadísticas
+![GitHub stats](https://github-readme-stats.vercel.app/api?username=TU_USUARIO&show_icons=true&theme=radical)
